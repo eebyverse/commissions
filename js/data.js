@@ -2782,6 +2782,19 @@ var data = {
 			hidden: false
 		},
 		{
+			// Glaceo | Aurelia 2
+			src: ["https://cdn.imgchest.com/files/d2da65091ce4.png"],
+			thumbnail: "https://cdn.imgchest.com/files/3a1cc85e8d07.png",
+			title: "TBD",
+			artist: "Glaceo",
+			artist_url: "https://bsky.app/profile/glaceo.bsky.social",
+			art_url: null,
+			desc: "TBD",
+			date_str: "Nov 2026",
+			tags: ["sfw", "aurelia"],
+			hidden: false
+		},
+		{
 			// Gravydood | Macie, Indra, and Dee
 			src: ["https://cdn.imgchest.com/files/741d87d1db34.png", "https://cdn.imgchest.com/files/1dcfb0585fb4.png"],
 			thumbnail: "https://cdn.imgchest.com/files/ba00f29ae1c6.png",
