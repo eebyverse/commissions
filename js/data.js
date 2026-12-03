@@ -2184,6 +2184,18 @@ var data = {
 			tags: ["sfw", "catria", "ingrid"],
 			hidden: false
 		},
+		{	// Fusenryo | Ingrid and Caeda
+			src: ["https://cdn.imgchest.com/files/6ff748862d7b.png"],
+			thumbnail: "https://cdn.imgchest.com/files/c88383ea2ab1.png",
+			title: "TBD",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "TBD<br/><br/>Gift for <strong><a href='https://bsky.app/profile/kiminokioku.bsky.social'>kiminokioku</a></strong>.",
+			date_str: "Nov 2026",
+			tags: ["sfw", "caeda", "ingrid", "gifts_given"],
+			hidden: false
+		},
 		{
 			// Fusenryo | Edelgard and Slurpuff
 			src: ["https://cdn.imgchest.com/files/4z9cv3jwbb7.png"],
@@ -2740,6 +2752,19 @@ var data = {
 			desc: "King Will and Queen Eupha of Euchronia, finding a moment's respite from royal obligations.",
 			date_str: "Feb 2025",
 			tags: ["sfw", "other"],
+			hidden: false
+		},
+		{
+			// Fusenryo | Kiria and Shamir
+			src: ["https://cdn.imgchest.com/files/4139011fbc4f.png"],
+			thumbnail: "https://cdn.imgchest.com/files/b4d4c5ad0e7c.png",
+			title: "TBD",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "TBD</em><br/><br/>Collab with <strong><a href='https://bsky.app/profile/violetblade.bsky.social'>VioletBlade</a></strong>.",
+			date_str: "Feb 2025",
+			tags: ["nsfw", "shamir", "other", "collab"],
 			hidden: false
 		},
 		{
