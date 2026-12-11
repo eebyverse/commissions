@@ -2764,7 +2764,7 @@ var data = {
 			art_url: null,
 			desc: "TBD.<br/><br/>Gift for <strong><a href='https://bsky.app/profile/anander.bsky.social'>Anander</a></strong>.",
 			date_str: "Dec 2026",
-			tags: ["sfw", "gifts_given"],
+			tags: ["sfw", "other", "gifts_given"],
 			hidden: false
 		},
 		{
