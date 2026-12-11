@@ -2755,6 +2755,19 @@ var data = {
 			hidden: false
 		},
 		{
+			// Fusenryo | Motoko
+			src: ["https://cdn.imgchest.com/files/7609100e6a40.png"],
+			thumbnail: "https://cdn.imgchest.com/files/1cb19f85ec10.png",
+			title: "TBD",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "TBD.<br/><br/>Gift for <strong><a href='https://bsky.app/profile/anander.bsky.social'>Anander</a></strong>.",
+			date_str: "Dec 2026",
+			tags: ["sfw", "gifts_given"],
+			hidden: false
+		},
+		{
 			// Fusenryo | Kiria and Shamir
 			src: ["https://cdn.imgchest.com/files/4139011fbc4f.png"],
 			thumbnail: "https://cdn.imgchest.com/files/b4d4c5ad0e7c.png",
