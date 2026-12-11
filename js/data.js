@@ -2776,7 +2776,7 @@ var data = {
 			artist_url: "https://skeb.jp/@fusenryo2",
 			art_url: null,
 			desc: "TBD</em><br/><br/>Collab with <strong><a href='https://bsky.app/profile/violetblade.bsky.social'>VioletBlade</a></strong>.",
-			date_str: "Feb 2025",
+			date_str: "Dec 2026",
 			tags: ["nsfw", "shamir", "other", "collab"],
 			hidden: false
 		},
