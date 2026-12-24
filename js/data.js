@@ -2161,7 +2161,7 @@ var data = {
 			tags: ["sfw", "aurelia", "collab"],
 			hidden: false
 		},
-		{	// Fusenryo | Aurelia
+		{	// Fusenryo | Christmas Aurelia
 			src: ["https://cdn.imgchest.com/files/cd7bb2e79850.png"],
 			thumbnail: "https://cdn.imgchest.com/files/f294d062ee0f.png",
 			title: "TBD",
@@ -2170,7 +2170,7 @@ var data = {
 			art_url: null,
 			desc: "TBD<br/><br/>Gift from <strong><a href='https://bsky.app/profile/kiminokioku.bsky.social'>kiminokioku</a></strong>.",
 			date_str: "Dec 2026",
-			tags: ["sfw", "aurelia", "gifts_received"],
+			tags: ["nsfw", "aurelia", "gifts_received"],
 			hidden: false
 		},
 		{	// Fusenryo | Azura and Lyn
