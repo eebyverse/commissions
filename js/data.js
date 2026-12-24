@@ -273,6 +273,19 @@ var data = {
 			hidden: false
 		},
 		{
+			// Arktoons | Camilla and Eirika
+			src: ["https://cdn.imgchest.com/files/018fc1cc9700.png"],
+			thumbnail: "https://cdn.imgchest.com/files/94ccff912df9.png",
+			title: "TBD",
+			artist: "Ark",
+			artist_url: "https://x.com/arktoons",
+			art_url: null,
+			desc: "TBD.",
+			date_str: "Dec 2026",
+			tags: ["sfw", "eirika", "camilla"],
+			hidden: false
+		},
+		{
 			// Asu | Lianna and Sakura
 			src: ["https://cdn.imgchest.com/files/7lxcp3mzl87.png"],
 			thumbnail: "https://cdn.imgchest.com/files/4gdcx9b8pw4.png",
@@ -2146,6 +2159,18 @@ var data = {
 			desc: "A new dawn on Daein's shores.<br/><br/>Collab with <strong><a href='https://bsky.app/profile/kiminokioku.bsky.social'>kiminokioku</a></strong>.",
 			date_str: "Aug 2026",
 			tags: ["sfw", "aurelia", "collab"],
+			hidden: false
+		},
+		{	// Fusenryo | Aurelia
+			src: ["https://cdn.imgchest.com/files/cd7bb2e79850.png"],
+			thumbnail: "https://cdn.imgchest.com/files/f294d062ee0f.png",
+			title: "TBD",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "TBD<br/><br/>Gift from <strong><a href='https://bsky.app/profile/kiminokioku.bsky.social'>kiminokioku</a></strong>.",
+			date_str: "Dec 2026",
+			tags: ["sfw", "aurelia", "gifts_received"],
 			hidden: false
 		},
 		{	// Fusenryo | Azura and Lyn
