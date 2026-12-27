@@ -1235,6 +1235,19 @@ var data = {
 			hidden: false
 		},
 		{
+			// DeebyFeeby | Micaiah
+			src: ["https://cdn.imgchest.com/files/98b39a1463f6.png"],
+			thumbnail: "https://cdn.imgchest.com/files/f51cfd784f22.png",
+			title: "TBD",
+			artist: "DeebyFeeby",
+			artist_url: "https://bsky.app/profile/deebyfeeby.bsky.social",
+			art_url: null,
+			desc: "TBD",
+			date_str: "Dec 2026",
+			tags: ["sfw", "micaiah"],
+			hidden: false
+		},
+		{
 			// DeebyFeeby | Eleanor
 			src: ["https://cdn.imgchest.com/files/739cx59xbb7.png"],
 			thumbnail: "https://cdn.imgchest.com/files/yxkczxrx2k7.png",
@@ -4076,7 +4089,7 @@ var data = {
 			art_url: null,
 			desc: "With Camilla near, Eirika knows she'll never drift into danger.<br/><br/>Gift from <strong><a href='https://bsky.app/profile/josejuliojmz.bsky.social'>José</a></strong>.",
 			date_str: "Apr 2026",
-			tags: ["sfw", "other", "gifts_received"],
+			tags: ["sfw", "eirika", "camilla", "gifts_received"],
 			hidden: false
 		},
 		{
