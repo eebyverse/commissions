@@ -2834,7 +2834,7 @@ var data = {
 		{
 			// Fusenryo | Say'ri and Ena
 			src: ["https://cdn.imgchest.com/files/a9e11009b142.jpg"],
-			thumbnail: "https://cdn.imgchest.com/files/c41f4142aa51.jpg",
+			thumbnail: "https://cdn.imgchest.com/files/f25d100402e0.png",
 			title: "TBD",
 			artist: "fusenryo2",
 			artist_url: "https://skeb.jp/@fusenryo2",
