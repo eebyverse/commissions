@@ -2546,6 +2546,19 @@ var data = {
 			hidden: false
 		},
 		{
+			// Fusenryo | Micaiah and Sumi
+			src: ["https://cdn.imgchest.com/files/c41f4142aa51.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/b3120025e6f7.png",
+			title: "A Test of Faith",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "Sumire's new partner in crime insists on regular breaks—even far removed from the nearest safe room...<br/><br/>Gift for <strong><a href='https://bsky.app/profile/kiminokioku.bsky.social'>kiminokioku</a></strong>.",
+			date_str: "Dec 2026",
+			tags: ["nsfw", "micaiah", "other", "gifts_given"],
+			hidden: false
+		},
+		{
 			// Fusenryo | Micaiah and Kotone
 			src: ["https://cdn.imgchest.com/files/38230f3cf7ae.png"],
 			thumbnail: "https://cdn.imgchest.com/files/b8ec8019b752.png",
@@ -2816,6 +2829,19 @@ var data = {
 			desc: "TBD</em><br/><br/>Collab with <strong><a href='https://bsky.app/profile/violetblade.bsky.social'>VioletBlade</a></strong>.",
 			date_str: "Dec 2026",
 			tags: ["nsfw", "shamir", "other", "collab"],
+			hidden: false
+		},
+		{
+			// Fusenryo | Say'ri and Ena
+			src: ["https://cdn.imgchest.com/files/a9e11009b142.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/c41f4142aa51.jpg",
+			title: "TBD",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "TBD</em><br/><br/>Collab with <strong><a href='https://bsky.app/profile/lothlanembers.bsky.social'>Ember</a></strong>.",
+			date_str: "Dec 2026",
+			tags: ["nsfw", "sayri", "other", "collab"],
 			hidden: false
 		},
 		{
