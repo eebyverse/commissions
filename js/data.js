@@ -2169,7 +2169,7 @@ var data = {
 			artist: "fusenryo2",
 			artist_url: "https://skeb.jp/@fusenryo2",
 			art_url: "https://bsky.app/profile/exaltedbrand.bsky.social/post/3lqly7qqrwc23",
-			desc: "On slow days in Daein, Aurelia has whiled away many an afternoon with her cousin Estelle—trading idle gossip and delighting in rumours...<br/><br/>Gift for <strong><a href='https://bsky.app/profile/loneshadowstar.bsky.social'>Loneshadowstar</a></strong>.",
+			desc: "On slow days in Daein, Aurelia has whiled away many an afternoon with her cousin Estelle – trading rumours and delighting in gossip...<br/><br/>Gift for <strong><a href='https://bsky.app/profile/loneshadowstar.bsky.social'>Loneshadowstar</a></strong>.",
 			date_str: "Jan 2027",
 			tags: ["sfw", "aurelia", "other", "gifts_given"],
 			hidden: false
