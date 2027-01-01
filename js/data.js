@@ -2162,6 +2162,18 @@ var data = {
 			tags: ["sfw", "aurelia", "other", "gifts_given"],
 			hidden: false
 		},
+		{	// Fusenryo | Aurelia and Estelle
+			src: ["https://cdn.imgchest.com/files/8bcbe0ac7cdd.png"],
+			thumbnail: "https://cdn.imgchest.com/files/2b48bda89fbb.png",
+			title: "TBD",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: "https://bsky.app/profile/exaltedbrand.bsky.social/post/3lqly7qqrwc23",
+			desc: "On slow days in Daein, Aurelia has whiled away many an afternoon with her cousin Estelle—trading idle gossip and delighting in rumours...<br/><br/>Gift for <strong><a href='https://bsky.app/profile/loneshadowstar.bsky.social'>Loneshadowstar</a></strong>.",
+			date_str: "Jan 2027",
+			tags: ["sfw", "aurelia", "other", "gifts_given"],
+			hidden: false
+		},
 		{	// Fusenryo | Summer Aurelia
 			src: ["https://cdn.imgchest.com/files/03d922688cdf.png"],
 			thumbnail: "https://cdn.imgchest.com/files/ac17473868b1.png",
